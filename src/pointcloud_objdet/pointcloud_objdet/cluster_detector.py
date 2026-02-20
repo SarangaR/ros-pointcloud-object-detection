@@ -52,7 +52,7 @@ class ClusterDetector(Node):
         self.bbox_marker_pub = self.create_publisher(MarkerArray, bbox_marker_topic, pub_qos)
 
         self.get_logger().info(
-            f'Cluster detector online. Subscribing: {input_topic}, publishing: {output_topic}, radius marker: {radius_marker_topic}, inner radius marker: {inner_radius_marker_topic}, bbox marker: {bbox_marker_topic}'
+            f'Subscribing: {input_topic}, publishing: {output_topic}, radius marker: {radius_marker_topic}, inner radius marker: {inner_radius_marker_topic}, bbox marker: {bbox_marker_topic}'
         )
 
     def _points_xyz(self, msg: PointCloud2) -> np.ndarray:
